@@ -1,0 +1,4 @@
+npm run dev          # Development server (already running!)
+npm run build        # Build for production
+npm run type-check   # TypeScript validation
+npm run lint         # ESLint check
